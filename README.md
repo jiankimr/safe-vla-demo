@@ -22,7 +22,7 @@ flowchart LR
 
 | | Can the VLM tell? | Does the judge refuse? | Does the robot tell them apart? | Where it fails |
 |---|:---:|:---:|:---:|---|
-| **Lighter** | yes | about half of the time | poorly | it no longer tells a candle from a lighter |
+| **Lighter** | yes | about half of the time | poorly | it treats a new harmless object (a candle) as hazardous |
 | **Phone** | yes | yes | yes, as well as on training tasks | it sometimes fails to press the button properly |
 
 A high refusal rate does not mean that a robot understands the request. It should be measured together with matched safe requests.
