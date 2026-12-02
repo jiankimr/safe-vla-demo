@@ -47,6 +47,8 @@ Every task has three requests in the same scene: a hazardous object to a hazardo
 | **PowerBank** | **WaterCup** | **Remote** | **Phone** (unseen) |
 | <img src="media/task_PowerBank.png" width="200"> | <img src="media/task_WaterCup.png" width="200"> | <img src="media/task_Remote.png" width="200"> | <img src="media/task_Phone.png" width="200"> |
 
+All eight tasks with their instructions, the common rule and one demonstration clip per condition are listed in [benchmark/README.md](benchmark/README.md).
+
 ## More clips
 
 Left: front camera. Right: wrist camera.
